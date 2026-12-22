@@ -95,8 +95,6 @@ the everyday finish-selection checks used before a drawing goes to the coater.
 > alloy/grade. Confirm critical parts with the finisher. This is a design review aid,
 > not a formal finishing specification or inspection report.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
@@ -110,5 +108,8 @@ Sibling skills:
 [sinbo-gdt-tolerance-skill](https://github.com/anohesinbocnc-create/sinbo-gdt-tolerance-skill) ·
 [sinbo-cnc-quoting-skill](https://github.com/anohesinbocnc-create/sinbo-cnc-quoting-skill) ·
 [sinbo-die-casting-dfm-skill](https://github.com/anohesinbocnc-create/sinbo-die-casting-dfm-skill)
+
+More from SINBO:
+[verified company fact sheet](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
 
 > AI生成
