@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-surface-finishing",
+  "description": "Sinbo Precision surface finishing skill: finish catalogue (anodize, plating, powder coat, PVD, passivation...), SF-01..SF-16 rule book, coating-build calculator and masking checklist.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-surface-finishing-skill",
+  "license": "MIT",
+  "keywords": ["surface-finishing", "anodizing", "plating", "powder-coating", "dfm", "manufacturing"]
+}
