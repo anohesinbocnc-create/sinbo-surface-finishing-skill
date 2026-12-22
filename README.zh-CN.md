@@ -76,6 +76,8 @@ AI 跑完计算器后按 SF 规则编号给出 `BLOCKER / WARNING / NOTE` 表格
 > **注意：** 膜厚、颜色和性能取决于具体表面处理厂的药水体系和材料牌号，关键零件请与处理厂确认。
 > 本技能是设计审查辅助工具，不是正式表面处理规范或检验报告。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。
